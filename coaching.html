@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Коучинг — прототип сайту</title>
+<meta name="claude:search" content="Клікабельний UX-прототип сторінки коучингу для творчих людей: запити, три формати онлайн-сесій з цінами з конфігураційного файлу, новорічна акція, етапи співпраці, відгуки, поширені запитання та демо-форма запису на сесію. Чорно-біла каркасна верстка.">
+<meta name="description" content="Коучинг для митців, креативних людей і підприємців: формати онлайн-сесій і запис.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="coaching" class="notes">
+<a class="skip" href="#main">Перейти до змісту</a>
+<header class="hdr" data-note="Шапка сайту (спільна для всіх сторінок)">
+  <div class="wrap">
+    <a class="logo" href="index.html" data-cfg="name">[Ім'я Прізвище]</a>
+    <nav class="nav" id="nav" aria-label="Головне меню"><a href="index.html" data-page="home">Головна</a><a href="coaching.html" data-page="coaching">Коучинг</a><a href="video.html" data-page="video">Відеокураторство</a><a href="index.html#kontakty" data-page="contacts">Контакти</a></nav>
+    <button type="button" class="burger" aria-expanded="false" aria-controls="nav" aria-label="Меню"><span></span></button>
+  </div>
+</header>
+<div class="legend"><div class="wrap"><span>Прототип для погодження структури й наповнення, не фінальний дизайн.</span><span>Текст у <span class="ph-t">[дужках]</span> — плейсхолдер, решта текстів — чернетка.</span></div></div>
+<main id="main">
+
+<section class="sec hero" data-note="1. Перший екран">
+  <div class="wrap">
+    <div class="hero-text">
+      <p class="eyebrow">Напрямок 1 — коучинг</p>
+      <h1>Коучинг для творчих людей</h1>
+      <p class="lead">Онлайн-сесії для митців, креативних людей, підприємців, авторів контенту та всіх, хто розвиває особистий бренд або запускає власний проєкт чи стартап.</p>
+      <p class="muted"><span class="ph-t">[Кілька речень від експертки: з чим допомагає і як працює]</span></p>
+      <div class="btns">
+        <button type="button" class="btn" data-book="">Записатися на сесію</button>
+        <a class="btn o" href="#formaty">Обрати формат</a>
+      </div>
+    </div>
+    <div class="ph r45"><span>Фото експертки (4:5)</span></div>
+  </div>
+</section>
+
+<section class="sec soft" data-note="2. З якими запитами можна звернутися">
+  <div class="wrap">
+    <div class="head"><h2>З якими запитами можна звернутися</h2></div>
+    <div class="grid g3"><article class="card req"><h3>Пошук власного творчого напрямку</h3><p class="muted">Коли хочеться зрозуміти, що саме твоє і куди рухатися далі.</p></article><article class="card req"><h3>Розвиток особистого бренду</h3><p class="muted">Як показати себе чесно й упізнавано: цінності, тон, позиціонування.</p></article><article class="card req"><h3>Запуск стартапу або творчого проєкту</h3><p class="muted">Від задуму до першого кроку: пріоритети, план, ресурси.</p></article><article class="card req"><h3>Робота з контентом</h3><p class="muted">Про що говорити, як знайти власний формат і регулярність.</p></article><article class="card req"><h3>Реалізація ідей</h3><p class="muted">Коли ідей багато, а до результату доходять одиниці.</p></article><article class="card req"><h3>Подолання творчого застою</h3><p class="muted">Повернути рух і енергію, коли робота зупинилася.</p></article></div>
+  </div>
+</section>
+
+<section class="sec" id="formaty" data-note="3. Три формати онлайн-сесій (ціни й тривалість — у site.config.js)">
+  <div class="wrap">
+    <div class="head"><h2>Формати онлайн-сесій</h2><p class="lead">Оберіть формат під свій запит. Якщо сумніваєтеся, вкажіть це у формі — визначимося разом.</p></div>
+    <div class="grid g3" id="formats"></div>
+  </div>
+</section>
+
+<section class="sec" id="promo" data-note="4. Акційна пропозиція (вмикається й вимикається в site.config.js)">
+  <div class="wrap">
+    <div class="promo">
+      <div class="promo-text">
+        <p class="eyebrow">Спеціальна пропозиція</p>
+        <h2 id="promo-title">Новорічна пропозиція</h2>
+        <p class="lead" id="promo-text"></p>
+        <p class="small" id="promo-cond"></p>
+        <p class="small muted" id="promo-end"></p>
+        <div class="btns"><button type="button" class="btn" data-book="promo">Записатися за акційною ціною</button></div>
+      </div>
+      <div class="price" id="promo-price">8 €</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec soft" data-note="5. Як проходить співпраця">
+  <div class="wrap">
+    <div class="head"><h2>Як проходить співпраця</h2></div>
+    <ol class="steps"><li><h3>Заявка</h3><p class="muted">Залиште заявку у формі нижче: формат, запит і зручний час.</p></li><li><h3>Підтвердження</h3><p class="muted"><span class="ph-t">[Як і де експертка підтверджує запис і час]</span></p></li><li><h3>Оплата</h3><p class="muted"><span class="ph-t">[Спосіб оплати — уточнити]</span></p></li><li><h3>Онлайн-сесія</h3><p class="muted"><span class="ph-t">[Платформа для зустрічі — уточнити]</span></p></li><li><h3>Після сесії</h3><p class="muted"><span class="ph-t">[Що клієнт отримує після сесії — уточнити]</span></p></li></ol>
+  </div>
+</section>
+
+<section class="sec" id="reviews" data-note="6. Відгуки клієнтів (лише реальні, вмикаються в site.config.js)">
+  <div class="wrap">
+    <div class="head"><h2>Відгуки клієнтів</h2><p class="small muted" id="review-note" hidden>Тут будуть лише реальні відгуки, опубліковані з дозволу клієнтів. Поки їх немає, блок можна приховати.</p></div>
+    <div class="grid g3" id="review-list"></div>
+  </div>
+</section>
+
+<section class="sec soft" data-note="7. Поширені запитання">
+  <div class="wrap">
+    <div class="head"><h2>Поширені запитання</h2></div>
+    <div class="faq"><details><summary>Як обрати формат сесії?</summary><p>Орієнтуйтеся на свій запит: класична сесія — для особистих і професійних цілей, дослідження особистого бренду — для позиціонування, сесія для розвитку ідей — для конкретного проєкту. Якщо сумніваєтеся, оберіть у формі «Ще не визначилася / не визначився».</p></details><details><summary>Як проходить онлайн-сесія?</summary><p><span class="ph-t">[Платформа, чи потрібна камера, як підготуватися]</span></p></details><details><summary>Скільки триває сесія?</summary><p>Тривалість вказана в картці кожного формату. <span class="ph-t">[Уточнити тривалість]</span></p></details><details><summary>Як оплатити сесію?</summary><p><span class="ph-t">[Способи оплати]</span></p></details><details><summary>Чи можна перенести або скасувати сесію?</summary><p><span class="ph-t">[Правила переносу та скасування]</span></p></details><details><summary>Чи конфіденційна сесія?</summary><p><span class="ph-t">[Умови конфіденційності]</span></p></details></div>
+  </div>
+</section>
+
+<section class="sec dark" id="zapys" data-note="8. Фінальний блок із записом на сесію (демо-форма)">
+  <div class="wrap form-wrap">
+    <div class="head" style="margin:0">
+      <h2>Записатися на сесію</h2>
+      <p class="lead">Заповніть форму, і <span data-cfg="name">[Ім'я Прізвище]</span> зв'яжеться з вами, щоб узгодити час. <span class="ph-t">[Термін відповіді — уточнити]</span></p>
+      <ul class="contacts" data-cfg="contacts" style="margin-top:16px"></ul>
+    </div>
+    <div>
+      <form class="demo" id="booking" data-done="booking-done" novalidate>
+        <div class="field"><label for="b-name">Ім'я *</label><input id="b-name" name="name" autocomplete="name" data-req><span class="err" hidden>Вкажіть ім'я</span></div>
+        <div class="field"><label for="b-contact">Email або Telegram *</label><input id="b-contact" name="contact" data-req><span class="err" hidden>Вкажіть, як з вами зв'язатися</span></div>
+        <div class="field full"><label for="b-format">Формат сесії</label><select id="b-format" name="format"></select></div>
+        <div class="check full" id="b-promo-row" hidden><input type="checkbox" id="b-promo" name="promo"><label for="b-promo" id="b-promo-label">Скористатися акційною пропозицією</label></div>
+        <div class="field full"><label for="b-time">Зручні дні та час</label><input id="b-time" name="time" placeholder="Наприклад: будні після 18:00"></div>
+        <div class="field full"><label for="b-msg">Ваш запит</label><textarea id="b-msg" name="message" placeholder="Коротко: з чим хочете попрацювати"></textarea></div>
+        <div class="check full"><input type="checkbox" id="b-consent" data-req><label for="b-consent">Погоджуюся на обробку даних, щоб зі мною зв'язалися щодо запису *</label><span class="err" hidden>Потрібна ваша згода</span></div>
+        <div class="full btns" style="align-items:center"><button class="btn">Надіслати заявку</button><span class="form-note">Демо-форма: дані нікуди не надсилаються.</span></div>
+      </form>
+      <div class="done" id="booking-done" tabindex="-1" hidden>
+        <h3>Заявку надіслано</h3>
+        <p class="muted">Це демонстрація: у робочій версії заявка прийде експертці на пошту або в Telegram, а вам — підтвердження.</p>
+        <button type="button" class="btn o" data-again="booking">Надіслати ще одну</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="ftr" data-note="Футер">
+  <div class="wrap">
+    <div><strong data-cfg="name">[Ім'я Прізвище]</strong>Коучинг для творчих людей і відеокураторство.</div>
+    <nav aria-label="Сторінки"><strong>Сторінки</strong><a href="index.html">Головна</a><a href="coaching.html">Коучинг</a><a href="video.html">Відеокураторство</a><a href="index.html#kontakty">Контакти</a></nav>
+    <div><strong>Соцмережі</strong><div data-cfg="contacts-inline" style="display:grid;gap:4px"></div></div>
+    <div class="ftr-bottom"><span>© 2026 <span data-cfg="name">[Ім'я Прізвище]</span></span><span>[Посилання на політику конфіденційності]</span></div>
+  </div>
+</footer>
+<button type="button" class="notes-btn" aria-pressed="true">Нотатки прототипу</button>
+<script src="site.config.js"></script>
+<script src="assets/app.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

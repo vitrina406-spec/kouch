@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Головна — прототип сайту</title>
+<meta name="claude:search" content="Клікабельний UX-прототип головної сторінки сайту особистого бренду експертки з коучингу для творчих людей і відеокураторства. Чорно-біла каркасна верстка з підписаними плейсхолдерами для фото, перший екран, два напрямки, блок про мене та контакти.">
+<meta name="description" content="Коучинг для творчих людей і відеокураторство: головна сторінка прототипу.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="home" class="notes">
+<a class="skip" href="#main">Перейти до змісту</a>
+<header class="hdr" data-note="1. Шапка сайту">
+  <div class="wrap">
+    <a class="logo" href="index.html" data-cfg="name">[Ім'я Прізвище]</a>
+    <nav class="nav" id="nav" aria-label="Головне меню"><a href="index.html" data-page="home">Головна</a><a href="coaching.html" data-page="coaching">Коучинг</a><a href="video.html" data-page="video">Відеокураторство</a><a href="index.html#kontakty" data-page="contacts">Контакти</a></nav>
+    <button type="button" class="burger" aria-expanded="false" aria-controls="nav" aria-label="Меню"><span></span></button>
+  </div>
+</header>
+<div class="legend"><div class="wrap"><span>Прототип для погодження структури й наповнення, не фінальний дизайн.</span><span>Текст у <span class="ph-t">[дужках]</span> — плейсхолдер, решта текстів — чернетка.</span></div></div>
+<main id="main">
+
+<section class="sec hero" data-note="2. Перший екран">
+  <div class="wrap">
+    <div class="hero-text">
+      <p class="eyebrow">Коучинг <span aria-hidden="true">/</span> Відеокураторство</p>
+      <h1>Простір для творчості, розвитку та втілення ідей</h1>
+      <p class="lead"><span data-cfg="name">[Ім'я Прізвище]</span> — коучка для творчих людей і відеокураторка. Допомагає знайти свій напрям, розкрити особистий бренд і довести ідеї до реалізації. <span class="ph-t">[Коротке позиціонування від експертки: 1–2 речення]</span></p>
+      <div class="btns">
+        <a class="btn" href="coaching.html">Дізнатися про коучинг</a>
+        <a class="btn o" href="video.html#portfolio">Переглянути портфоліо</a>
+      </div>
+    </div>
+    <div class="ph r45"><span>Фото експертки (вертикальне, 4:5)</span></div>
+  </div>
+</section>
+
+<section class="sec" data-note="3. Два напрямки діяльності">
+  <div class="wrap">
+    <div class="head"><h2>Два напрямки</h2><p class="lead">Оберіть, з чим прийшли: робота над собою та своїми ідеями або творчий відеопроєкт.</p></div>
+    <div class="dirs">
+      <article class="dir">
+        <div class="ph r169"><span>Ілюстрація напрямку «Коучинг»</span></div>
+        <p class="eyebrow">Напрямок 1</p>
+        <h3 style="font-size:28px">Коучинг</h3>
+        <p class="muted">Онлайн-сесії для митців, креативних людей, підприємців та авторів контенту: творчий напрям, особистий бренд, запуск проєктів і стартапів.</p>
+        <ul><li>Класична коучингова сесія</li><li>Дослідження особистого бренду</li><li>Сесія для розвитку ідей</li></ul>
+        <a class="btn" href="coaching.html">Перейти до коучингу</a>
+      </article>
+      <article class="dir">
+        <div class="ph r169"><span>Ілюстрація напрямку «Відеокураторство»</span></div>
+        <p class="eyebrow">Напрямок 2</p>
+        <h3 style="font-size:28px">Відеокураторство</h3>
+        <p class="muted">Кураторство творчих відеопроєктів: від задуму та концепції до готового відео.</p>
+        <ul><li>Відеопортфоліо</li><li>Формати співпраці</li><li>Етапи роботи над проєктом</li></ul>
+        <a class="btn" href="video.html">Перейти до відеокураторства</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec soft about" id="pro-mene" data-note="4. Про мене">
+  <div class="wrap">
+    <div class="ph r45"><span>Фото експертки (у роботі або портрет)</span></div>
+    <div class="about-text">
+      <div class="head" style="margin:0"><h2>Про мене</h2></div>
+      <div><h3>Історія</h3><p><span class="ph-t">[Історія експертки від першої особи: як прийшла до творчості, коучингу та відео, що для неї важливо — 3–5 речень]</span></p></div>
+      <div><h3>Цінності</h3>
+        <ul class="values">
+          <li><strong><span class="ph-t">[Цінність 1]</span></strong><span class="muted small"><span class="ph-t">[1–2 речення пояснення]</span></span></li>
+          <li><strong><span class="ph-t">[Цінність 2]</span></strong><span class="muted small"><span class="ph-t">[1–2 речення пояснення]</span></span></li>
+          <li><strong><span class="ph-t">[Цінність 3]</span></strong><span class="muted small"><span class="ph-t">[1–2 речення пояснення]</span></span></li>
+        </ul>
+      </div>
+      <div><h3>Філософія та підхід</h3><p><span class="ph-t">[Як експертка працює з людьми та проєктами: принципи, підхід, чого чекати від співпраці — 2–4 речення]</span></p></div>
+      <div><h3>Досвід і освіта</h3><p class="muted"><span class="ph-t">[Лише підтверджені факти: освіта, сертифікати, проєкти. Якщо даних немає — блок можна прибрати]</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="kontakty" data-note="5. Контакти та соціальні мережі">
+  <div class="wrap">
+    <div class="head"><h2>Контакти</h2><p class="lead">Напишіть зручним способом або оберіть дію нижче.</p></div>
+    <ul class="contacts" data-cfg="contacts"></ul>
+    <div class="btns" style="margin-top:32px">
+      <a class="btn" href="coaching.html#zapys">Записатися на сесію</a>
+      <a class="btn o" href="video.html#kontakt">Обговорити відеопроєкт</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="ftr" data-note="Футер">
+  <div class="wrap">
+    <div><strong data-cfg="name">[Ім'я Прізвище]</strong>Коучинг для творчих людей і відеокураторство.</div>
+    <nav aria-label="Сторінки"><strong>Сторінки</strong><a href="index.html">Головна</a><a href="coaching.html">Коучинг</a><a href="video.html">Відеокураторство</a><a href="index.html#kontakty">Контакти</a></nav>
+    <div><strong>Соцмережі</strong><div data-cfg="contacts-inline" style="display:grid;gap:4px"></div></div>
+    <div class="ftr-bottom"><span>© 2026 <span data-cfg="name">[Ім'я Прізвище]</span></span><span>[Посилання на політику конфіденційності]</span></div>
+  </div>
+</footer>
+<button type="button" class="notes-btn" aria-pressed="true">Нотатки прототипу</button>
+<script src="site.config.js"></script>
+<script src="assets/app.js"></script>
+
+</body>
+</html>

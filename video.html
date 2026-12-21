@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Відеокураторство — прототип сайту</title>
+<meta name="claude:search" content="Клікабельний UX-прототип сторінки відеокураторства: позиціонування, про напрямок, відеопортфоліо з великими прев'ю, що відкриваються у вікні, формати співпраці, етапи роботи та демо-форма для обговорення проєкту. Чорно-біла каркасна верстка з плейсхолдерами.">
+<meta name="description" content="Відеокураторство творчих проєктів: портфоліо, формати співпраці та етапи роботи.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="video" class="notes">
+<a class="skip" href="#main">Перейти до змісту</a>
+<header class="hdr" data-note="Шапка сайту (спільна для всіх сторінок)">
+  <div class="wrap">
+    <a class="logo" href="index.html" data-cfg="name">[Ім'я Прізвище]</a>
+    <nav class="nav" id="nav" aria-label="Головне меню"><a href="index.html" data-page="home">Головна</a><a href="coaching.html" data-page="coaching">Коучинг</a><a href="video.html" data-page="video">Відеокураторство</a><a href="index.html#kontakty" data-page="contacts">Контакти</a></nav>
+    <button type="button" class="burger" aria-expanded="false" aria-controls="nav" aria-label="Меню"><span></span></button>
+  </div>
+</header>
+<div class="legend"><div class="wrap"><span>Прототип для погодження структури й наповнення, не фінальний дизайн.</span><span>Текст у <span class="ph-t">[дужках]</span> — плейсхолдер, решта текстів — чернетка.</span></div></div>
+<main id="main">
+
+<section class="sec hero" data-note="1. Перший екран">
+  <div class="wrap">
+    <div class="hero-text">
+      <p class="eyebrow">Напрямок 2 — відеокураторство</p>
+      <h1>Відеокураторство творчих проєктів</h1>
+      <p class="lead"><span data-cfg="name">[Ім'я Прізвище]</span> супроводжує відеопроєкти від ідеї до готового відео: допомагає знайти історію, вибудувати концепцію та зберегти авторський задум.</p>
+      <p class="muted"><span class="ph-t">[Коротко від експертки: з якими проєктами та авторами працює]</span></p>
+      <div class="btns">
+        <a class="btn" href="#kontakt">Обговорити проєкт</a>
+        <a class="btn o" href="#portfolio">Дивитися портфоліо</a>
+      </div>
+    </div>
+    <div class="ph r169 play"><span>Шоурил або фото експертки (16:9)</span></div>
+  </div>
+</section>
+
+<section class="sec soft" data-note="2. Про напрямок">
+  <div class="wrap">
+    <div class="head"><h2>Про напрямок</h2></div>
+    <div class="about-dir">
+      <div><h3>Що таке відеокураторство</h3><p class="muted">Супровід відеопроєкту як цілого: від задуму й концепції до готового відео, щоб результат відповідав авторському задуму. <span class="ph-t">[Визначення погодити з експерткою]</span></p></div>
+      <div><h3>Які завдання допомагає вирішити</h3>
+        <ul><li>Перетворити ідею на зрозумілу концепцію</li><li>Вибудувати історію та структуру відео</li><li>Підібрати формат і команду</li><li>Зберегти цілісність проєкту на всіх етапах</li><li><span class="ph-t">[Інші задачі — уточнити]</span></li></ul>
+      </div>
+      <div><h3>Творчий підхід</h3><p class="muted"><span class="ph-t">[Як експертка працює: принципи, естетика, теми та автори, з якими їй цікаво — 2–4 речення]</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="portfolio" data-note="3. Відеопортфоліо (список — у site.config.js)">
+  <div class="wrap">
+    <div class="head"><h2>Відеопортфоліо</h2><p class="lead">Натисніть на роботу, щоб відкрити відео.</p></div>
+    <div class="pf" id="portfolio-list"></div>
+  </div>
+</section>
+
+<section class="sec soft" data-note="4. Формати співпраці (ціни — у site.config.js)">
+  <div class="wrap">
+    <div class="head"><h2>Формати співпраці</h2><p class="lead">Чернетка форматів: назви та умови погодимо з експерткою.</p></div>
+    <div class="grid g3" id="video-formats"></div>
+  </div>
+</section>
+
+<section class="sec" data-note="5. Етапи роботи над проєктом">
+  <div class="wrap">
+    <div class="head"><h2>Як ми працюємо над проєктом</h2></div>
+    <ol class="steps"><li><h3>Знайомство та задача</h3><p class="muted">Обговорюємо ідею, мету, аудиторію й терміни.</p></li><li><h3>Концепція</h3><p class="muted">Формулюємо задум, історію та формат відео.</p></li><li><h3>Підготовка та виробництво</h3><p class="muted">Команда, локації, зйомка або підбір матеріалу.</p></li><li><h3>Монтаж і доопрацювання</h3><p class="muted">Збираємо відео та доводимо до задуму.</p></li><li><h3>Готовий результат</h3><p class="muted"><span class="ph-t">[Що передається клієнту: файли, версії, публікація — уточнити]</span></p></li></ol>
+  </div>
+</section>
+
+<section class="sec dark" id="kontakt" data-note="6. Фінальний заклик до співпраці та контакти (демо-форма)">
+  <div class="wrap form-wrap">
+    <div class="head" style="margin:0">
+      <h2>Маєте ідею для відеопроєкту?</h2>
+      <p class="lead">Розкажіть про задум — обговоримо формат і наступні кроки.</p>
+      <ul class="contacts" data-cfg="contacts" style="margin-top:16px"></ul>
+    </div>
+    <div>
+      <form class="demo" id="project" data-done="project-done" novalidate>
+        <div class="field"><label for="v-name">Ім'я *</label><input id="v-name" name="name" autocomplete="name" data-req><span class="err" hidden>Вкажіть ім'я</span></div>
+        <div class="field"><label for="v-contact">Email або Telegram *</label><input id="v-contact" name="contact" data-req><span class="err" hidden>Вкажіть, як з вами зв'язатися</span></div>
+        <div class="field full"><label for="v-format">Формат співпраці</label><select id="v-format" name="format"></select></div>
+        <div class="field full"><label for="v-idea">Опис ідеї *</label><textarea id="v-idea" name="idea" placeholder="Що за проєкт, для кого, що вже є" data-req></textarea><span class="err" hidden>Опишіть ідею кількома реченнями</span></div>
+        <div class="field"><label for="v-links">Посилання на матеріали</label><input id="v-links" name="links" placeholder="Необов'язково"></div>
+        <div class="field"><label for="v-deadline">Бажані терміни</label><input id="v-deadline" name="deadline" placeholder="Необов'язково"></div>
+        <div class="check full"><input type="checkbox" id="v-consent" data-req><label for="v-consent">Погоджуюся на обробку даних, щоб зі мною зв'язалися щодо проєкту *</label><span class="err" hidden>Потрібна ваша згода</span></div>
+        <div class="full btns" style="align-items:center"><button class="btn">Обговорити проєкт</button><span class="form-note">Демо-форма: дані нікуди не надсилаються.</span></div>
+      </form>
+      <div class="done" id="project-done" tabindex="-1" hidden>
+        <h3>Дякуємо, заявку отримано</h3>
+        <p class="muted">Це демонстрація: у робочій версії повідомлення прийде експертці на пошту або в Telegram.</p>
+        <button type="button" class="btn o" data-again="project">Надіслати ще одну</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<dialog class="modal" id="video-modal" aria-labelledby="vm-title">
+  <div class="modal-body">
+    <div class="modal-head"><h3 id="vm-title">Відео</h3><button type="button" class="btn o modal-close" id="vm-close">Закрити</button></div>
+    <div class="ph r169 play"><span>Тут відтворюється відео (YouTube або Vimeo)</span></div>
+    <p class="muted" id="vm-desc"></p>
+    <a class="btn" id="vm-link" href="#" target="_blank" rel="noopener" hidden>Відкрити відео</a>
+  </div>
+</dialog>
+
+</main>
+<footer class="ftr" data-note="Футер">
+  <div class="wrap">
+    <div><strong data-cfg="name">[Ім'я Прізвище]</strong>Коучинг для творчих людей і відеокураторство.</div>
+    <nav aria-label="Сторінки"><strong>Сторінки</strong><a href="index.html">Головна</a><a href="coaching.html">Коучинг</a><a href="video.html">Відеокураторство</a><a href="index.html#kontakty">Контакти</a></nav>
+    <div><strong>Соцмережі</strong><div data-cfg="contacts-inline" style="display:grid;gap:4px"></div></div>
+    <div class="ftr-bottom"><span>© 2026 <span data-cfg="name">[Ім'я Прізвище]</span></span><span>[Посилання на політику конфіденційності]</span></div>
+  </div>
+</footer>
+<button type="button" class="notes-btn" aria-pressed="true">Нотатки прототипу</button>
+<script src="site.config.js"></script>
+<script src="assets/app.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
